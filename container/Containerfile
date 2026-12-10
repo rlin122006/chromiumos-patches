@@ -1,0 +1,16 @@
+FROM docker.io/library/debian:trixie
+ARG USER_NAME
+ARG HOST_UID
+ARG HOST_GID
+ARG ROOT
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    ca-certificates curl git python3 sudo util-linux util-linux-extra \
+    xz-utils zstd bzip2 file procps kmod locales less nano openssh-client
+RUN sed -i 's/# en_US.UTF-8/en_US.UTF-8/' /etc/locale.gen && locale-gen
+RUN groupadd -o -g "$HOST_GID" "$USER_NAME" && \
+    useradd -o -M -u "$HOST_UID" -g "$HOST_GID" -d "$ROOT/home" -s /bin/bash "$USER_NAME" && \
+    echo "$USER_NAME ALL=(ALL) NOPASSWD: ALL" > /etc/sudoers.d/cros && \
+    echo 'umask 022' >> /etc/bash.bashrc
+ENV LANG=en_US.UTF-8
+ENV PATH="${ROOT}/depot_tools:${PATH}"
+USER $USER_NAME
