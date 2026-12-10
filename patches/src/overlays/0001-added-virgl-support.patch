@@ -1,0 +1,26 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Riley <rlin122006@gmail.com>
+Date: Thu, 10 Dec 2026 05:56:34 +0000
+Subject: [PATCH] added virgl support
+
+Change-Id: I1e554c0098fd47ae953fa36a153d7618504f911b
+---
+ overlay-amd64-generic/profiles/base/make.defaults | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/overlay-amd64-generic/profiles/base/make.defaults b/overlay-amd64-generic/profiles/base/make.defaults
+index 8f0c6588b68..129c03ead4f 100644
+--- a/overlay-amd64-generic/profiles/base/make.defaults
++++ b/overlay-amd64-generic/profiles/base/make.defaults
+@@ -52,7 +52,7 @@ USE="${USE} vulkan"
+ USE="${USE} legacy_firmware_ui"
+ 
+ # Enable a few more video cards as this is a generic board.
+-VIDEO_CARDS="intel llvmpipe nouveau radeon"
++VIDEO_CARDS="intel llvmpipe nouveau radeon virgl"
+ 
+ # Virtual machines don't have physical TPMs.
+ # Enable TPM2.0 simulator on it.
+-- 
+2.47.3
+
