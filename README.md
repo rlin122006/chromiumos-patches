@@ -76,6 +76,25 @@ git commit -m "commit message"
 xargs -r cros workon --board=amd64-generic start < ../chromiumos-patches/workon.txt
 ```
 
+## Patching Chromium
+
+### Get Dependencies
+
+```sh
+cd ./chromium/src/
+sudo ./build/install-build-deps.sh
+```
+
+### Build Into ChromiumOS Image
+
+```sh
+cd ./chromiumos/
+cros workon --board=amd64-generic start chromeos-chrome
+cros_sdk --chrome-root=/home/riley/Projects/cros/chromium -- emerge-amd64-generic chromeos-chrome
+cros build-packages --board=amd64-generic
+cros build-image --board=amd64-generic --no-enable-rootfs-verification test
+```
+
 ## Troubleshooting
 
 ### If your user is not in the portage group in the container

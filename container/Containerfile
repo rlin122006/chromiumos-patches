@@ -5,7 +5,8 @@ ARG HOST_GID
 ARG ROOT
 RUN apt-get update && apt-get install -y --no-install-recommends \
     ca-certificates curl git python3 sudo util-linux util-linux-extra \
-    xz-utils zstd bzip2 file procps kmod locales less nano openssh-client
+    xz-utils zstd bzip2 file procps kmod locales less nano openssh-client \
+    lsb-release
 RUN sed -i 's/# en_US.UTF-8/en_US.UTF-8/' /etc/locale.gen && locale-gen
 RUN groupadd -o -g "$HOST_GID" "$USER_NAME" && \
     useradd -o -M -u "$HOST_UID" -g "$HOST_GID" -d "$ROOT/home" -s /bin/bash "$USER_NAME" && \
