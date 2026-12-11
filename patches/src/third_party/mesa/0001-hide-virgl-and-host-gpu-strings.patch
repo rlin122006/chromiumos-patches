@@ -1,0 +1,69 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Riley <rlin122006@gmail.com>
+Date: Fri, 11 Dec 2026 06:43:53 +0000
+Subject: [PATCH] hide virgl and host gpu strings
+
+Change-Id: I08d20100d2a3a9b842531da79f6ebe62b1cd0dc1
+---
+ VERSION                                  |  2 +-
+ meson.build                              |  2 +-
+ src/gallium/drivers/virgl/virgl_screen.c | 10 +++-------
+ 3 files changed, 5 insertions(+), 9 deletions(-)
+
+diff --git a/VERSION b/VERSION
+index 98cb05e6057..95f8a283f00 100644
+--- a/VERSION
++++ b/VERSION
+@@ -1 +1 @@
+-27.0.0-devel
++22.0.2
+diff --git a/meson.build b/meson.build
+index c8aa6f003de..a07ca2acc4d 100644
+--- a/meson.build
++++ b/meson.build
+@@ -6,7 +6,7 @@ project(
+   ['c', 'cpp'],
+   version : files('VERSION'),
+   license : 'MIT',
+-  meson_version : '>= 1.7.0',
++  meson_version : '>= 1.5.0',
+   default_options : [
+     'buildtype=debugoptimized',
+     'b_ndebug=if-release',
+diff --git a/src/gallium/drivers/virgl/virgl_screen.c b/src/gallium/drivers/virgl/virgl_screen.c
+index 2515347983e..39f134115d5 100644
+--- a/src/gallium/drivers/virgl/virgl_screen.c
++++ b/src/gallium/drivers/virgl/virgl_screen.c
+@@ -63,18 +63,14 @@ DEBUG_GET_ONCE_FLAGS_OPTION(virgl_debug, "VIRGL_DEBUG", virgl_debug_options, 0)
+ static const char *
+ virgl_get_vendor(struct pipe_screen *screen)
+ {
+-   return "Mesa";
++   return "Intel";
+ }
+ 
+ 
+ static const char *
+ virgl_get_name(struct pipe_screen *screen)
+ {
+-   struct virgl_screen *vscreen = virgl_screen(screen);
+-   if (vscreen->caps.caps.v2.host_feature_check_version >= 5)
+-      return vscreen->caps.caps.v2.renderer;
+-
+-   return "virgl";
++   return "Mesa Intel(R) UHD Graphics (TGL GT2)";
+ }
+ 
+ #define VIRGL_SHADER_STAGE_CAP_V2(CAP, STAGE) \
+@@ -958,7 +954,7 @@ fixup_renderer(union virgl_caps *caps)
+       return;
+ 
+    char renderer[64];
+-   int renderer_len = snprintf(renderer, sizeof(renderer), "virgl (%s)",
++   int renderer_len = snprintf(renderer, sizeof(renderer), "%s",
+                                caps->v2.renderer);
+    if (renderer_len >= 64) {
+       memcpy(renderer + 59, "...)", 4);
+-- 
+2.47.3
+

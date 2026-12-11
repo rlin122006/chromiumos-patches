@@ -1,0 +1,25 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Riley <rlin122006@gmail.com>
+Date: Fri, 11 Dec 2026 06:41:16 +0000
+Subject: [PATCH] added mesa-llvmpipe dependency
+
+Change-Id: Id0038837c3cdcc967ea14f48dc6c7229c2eb414e
+---
+ media-libs/mesa-llvmpipe/mesa-llvmpipe-9999.ebuild | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/media-libs/mesa-llvmpipe/mesa-llvmpipe-9999.ebuild b/media-libs/mesa-llvmpipe/mesa-llvmpipe-9999.ebuild
+index 4c20828ce6c4..de665fb54794 100644
+--- a/media-libs/mesa-llvmpipe/mesa-llvmpipe-9999.ebuild
++++ b/media-libs/mesa-llvmpipe/mesa-llvmpipe-9999.ebuild
+@@ -34,6 +34,7 @@ RDEPEND="
+ 	dev-libs/expat
+ 	>=sys-libs/zlib-1.2.9
+ 	>=x11-libs/libdrm-2.4.109
++	dev-util/spirv-tools
+ "
+ DEPEND="
+ 	${RDEPEND}
+-- 
+2.47.3
+
