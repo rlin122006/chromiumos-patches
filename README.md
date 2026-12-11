@@ -55,13 +55,20 @@ lsblk # nvme0n1 should be the blank 32G disk
 poweroff
 ```
 
+### Normal Usage
+
+```sh
+./scripts/launch-chomiumos.sh
+```
+
 ### Applying and Exporting Patches
 
 ```sh
 # exporting
+repo start branch-name .
 git branch -vv
 git add .
-git commit -m "commit"
+git commit -m "commit message"
 ./scripts/export.sh # exports commited patches to patches/
 
 # applying
