@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-root="$HOME/cros"
+root="$HOME/Projects/cros"
 mountpoint -q "$root" || { echo "$root is not mounted" >&2; exit 1; }
 mkdir -p "$root"/{chromiumos,home}
 

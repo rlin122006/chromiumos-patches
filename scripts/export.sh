@@ -17,3 +17,5 @@ repo forall -c 'if [ "$(git rev-list --count "$REPO_LREV..HEAD")" -gt 0 ]; then
 fi'
 
 repo manifest -o "$here/../manifest.xml"
+
+cros workon --board=amd64-generic list > "$here/../workon.txt"

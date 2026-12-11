@@ -66,6 +66,7 @@ git commit -m "commit"
 
 # applying
 ./scripts/apply.sh # applies patches/ to source
+xargs -r cros workon --board=amd64-generic start < ../chromiumos-patches/workon.txt
 ```
 
 ## Troubleshooting
