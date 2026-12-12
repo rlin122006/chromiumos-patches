@@ -72,7 +72,7 @@ git commit -m "commit message"
 ./scripts/export.sh # exports commited patches to patches/
 
 # applying
-./scripts/apply.sh # applies patches/ to source
+./scripts/apply-chromiumos.sh # applies patches/ to source
 xargs -r cros workon --board=amd64-generic start < ../chromiumos-patches/workon.txt
 ```
 
@@ -101,10 +101,23 @@ sudo ./build/install-build-deps.sh
 
 ```sh
 cd ./chromiumos/
-cros workon --board=amd64-generic start chromeos-chrome
-cros_sdk --chrome-root=/home/riley/Projects/cros/chromium -- emerge-amd64-generic chromeos-chrome
+cros_sdk --chrome-root=/home/riley/Projects/cros/chromium -- emerge-amd64-generic chromeos-base/chrome-icu chromeos-base/chromeos-chrome
 cros build-packages --board=amd64-generic
 cros build-image --board=amd64-generic --no-enable-rootfs-verification test
+```
+
+### Applying and Exporting Patches
+
+```sh
+# exporting
+git switch -c branch
+git branch -vv
+git add .
+git commit -m "commit message"
+./scripts/export.sh # exports commited patches to patches/
+
+# applying
+./scripts/apply-chromium.sh # applies patches-chromium/ to source
 ```
 
 ## Troubleshooting
