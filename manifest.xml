@@ -23,11 +23,11 @@
   <project name="aosp/platform/system/keymaster" path="src/aosp/system/keymint-local" revision="96ba0e1d853cabb549b7b90e30db04da9d01b3ad" upstream="refs/heads/android13-platform-release" dest-branch="refs/heads/android13-platform-release"/>
   <project name="aosp/platform/system/libbase" path="src/aosp/system/libbase" revision="9537e373c71c26c5495be60d267dff5eb88b180f" upstream="refs/heads/master" dest-branch="refs/heads/master" groups="paygen"/>
   <project name="aosp/platform/system/logging" path="src/aosp/system/logging" revision="2e909ccdf779939e5caa5ab52851f38f22037ae9" upstream="refs/heads/master" dest-branch="refs/heads/master"/>
-  <project name="apps/libapps" path="src/third_party/libapps" revision="43e502622ed52e0f470fbc925c7858d742e0d62c" upstream="refs/heads/main" dest-branch="refs/heads/main">
+  <project name="apps/libapps" path="src/third_party/libapps" revision="0cd117f8ce9f826137e909dae543f5c5950670b7" upstream="refs/heads/main" dest-branch="refs/heads/main">
     <annotation name="branch-mode" value="pin"/>
   </project>
   <project name="breakpad/breakpad" path="src/third_party/breakpad" revision="98ef9987d967ac578462967e8de32ac7a36d7240"/>
-  <project name="chromium/src/components/policy" path="src/chromium/src/components/policy" remote="chromium" revision="1b8e3c10a4fad4b1d2ecd3a86799467a611d1c49" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
+  <project name="chromium/src/components/policy" path="src/chromium/src/components/policy" remote="chromium" revision="d4163f8b7722b3910c1e9e5ac62cc570be91d686" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromium/src/media/midi" path="src/chromium/src/media/midi" remote="chromium" revision="994a857415f55e5c280e4f54645ba6d794c400f9"/>
   <project name="chromium/src/net/tools/testserver" path="src/chromium/src/net/tools/testserver" remote="chromium" revision="4afe27fee76ed8451293415e43e9df404bc8da52" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromium/src/third_party/Python-Markdown" path="src/chromium/src/third_party/Python-Markdown" remote="chromium" revision="0f4473546172a64636f5d841410c564c0edad625" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
@@ -43,10 +43,10 @@
     <copyfile src="AUTHORS" dest="AUTHORS"/>
     <copyfile src="LICENSE" dest="LICENSE"/>
   </project>
-  <project name="chromiumos/chromite" path="infra/chromite-HEAD" revision="061029ac47e897434e01e25c5262b29fc1d816ab" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="buildtools,paygen">
+  <project name="chromiumos/chromite" path="infra/chromite-HEAD" revision="e943afbc42840b33092de1ae2ddd866045f821bd" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="buildtools,paygen">
     <annotation name="branch-mode" value="tot"/>
   </project>
-  <project name="chromiumos/config" path="src/config" revision="0a7984730fe4f5808210a867dc1a5e08afd5a771" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="config,partner-config,paygen"/>
+  <project name="chromiumos/config" path="src/config" revision="b2538cbd96694e408df0dd104aa833b438402ce1" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="config,partner-config,paygen"/>
   <project name="chromiumos/containers/cros-container-guest-tools" path="src/platform/container-guest-tools" revision="ed6a1a22c1bf157e3d8fa04ef7868521fa07b012" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromiumos/graphyte" path="src/platform/graphyte" revision="f661990d0379f1030bdaa93c573ef4a50e9c6e66" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromiumos/infra/build/empty-project" path="src/platform/empty-project" revision="d2d95e8af89939f893b1443135497c1f5572aebc" groups="firmware,minilayout,paygen">
@@ -61,21 +61,21 @@
   <project name="chromiumos/infra/go" path="infra/go" revision="bcbaac4d4b62898d23195a11060b0894c830664a" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="chromeos-admin">
     <annotation name="branch-mode" value="tot"/>
   </project>
-  <project name="chromiumos/infra/proto" path="infra/proto_branched" revision="b8364ea593e731ca498a2cb63d78922c22cc0558" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
-  <project name="chromiumos/infra/proto" path="infra/proto" revision="b8364ea593e731ca498a2cb63d78922c22cc0558" upstream="refs/heads/main" dest-branch="refs/heads/main">
+  <project name="chromiumos/infra/proto" path="infra/proto_branched" revision="df3f3790db816d7f63ccd0264fc4bd176023656d" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
+  <project name="chromiumos/infra/proto" path="infra/proto" revision="df3f3790db816d7f63ccd0264fc4bd176023656d" upstream="refs/heads/main" dest-branch="refs/heads/main">
     <annotation name="branch-mode" value="tot"/>
   </project>
-  <project name="chromiumos/infra/recipes" path="infra/recipes" revision="0a9843aca8b0e75814f814ae6e6beb3d36c0dc23" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="chromeos-admin">
+  <project name="chromiumos/infra/recipes" path="infra/recipes" revision="8f7886200149c558509d2a61f6cd7074f9b1a469" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="chromeos-admin">
     <annotation name="branch-mode" value="drop"/>
   </project>
   <project name="chromiumos/infra/suite_scheduler" path="infra/suite_scheduler" revision="6b315ff614aedfbeb74b0da5b72c379c4dc3128f" upstream="refs/heads/main" dest-branch="refs/heads/main">
     <annotation name="branch-mode" value="drop"/>
   </project>
-  <project name="chromiumos/manifest" path="manifest" revision="beef564eb51b8a2b83d73549bb25530790b23611" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
-  <project name="chromiumos/overlays/board-overlays" path="src/overlays" revision="e01c99fdbf9654f3c05090bb156059a262ea0ec4" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="firmware,minilayout,paygen"/>
-  <project name="chromiumos/overlays/chromiumos-overlay" path="src/third_party/chromiumos-overlay" revision="0da2227ac19c9b1aec1d86d352be75b7dc198d87" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="firmware,labtools,minilayout,paygen,ti50" sync-c="true"/>
+  <project name="chromiumos/manifest" path="manifest" revision="e18b51ce1ba4af4c01a65c8f7385325872956ff4" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
+  <project name="chromiumos/overlays/board-overlays" path="src/overlays" revision="730fb8526293ebf04559e1ce7e47b2f14bd717ba" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="firmware,minilayout,paygen"/>
+  <project name="chromiumos/overlays/chromiumos-overlay" path="src/third_party/chromiumos-overlay" revision="504ea0caaf148ccc644d3d27bef1bd2585f3a7bf" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="firmware,labtools,minilayout,paygen,ti50" sync-c="true"/>
   <project name="chromiumos/overlays/eclass-overlay" path="src/third_party/eclass-overlay" revision="db33b508d3d3b40c5b79865a33b19e3b21b32615" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="firmware,labtools,minilayout,paygen"/>
-  <project name="chromiumos/overlays/portage-stable" path="src/third_party/portage-stable" revision="8ae8a25c03f1ddfd93e03c10abc41e6e8d909c8a" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="firmware,labtools,minilayout,paygen"/>
+  <project name="chromiumos/overlays/portage-stable" path="src/third_party/portage-stable" revision="c4ed6cecbbf8794d2247490cd88bc55294536d8e" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="firmware,labtools,minilayout,paygen"/>
   <project name="chromiumos/overlays/toolchains" path="src/third_party/toolchains-overlay" revision="e3a5959168189fad09356676c5d2ffc87b69f43b" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="firmware,labtools,minilayout,paygen"/>
   <project name="chromiumos/platform/assets" path="src/platform/assets" revision="a3a0fb75a8cd4178a2917574ef6371b427f9818a" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromiumos/platform/audiotest" path="src/platform/audiotest" revision="27ae61ddabbfe34b335fb8210dcd4b86ba450d9b" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
@@ -88,22 +88,22 @@
   <project name="chromiumos/platform/camera" path="src/platform/camera" revision="47fda3a408a8106e9bd2bbfce6edebae87c223a3" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromiumos/platform/cbor" path="src/platform/cbor" revision="79d6e8082dcba1fce04cf563e598679fb42d8020" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromiumos/platform/cfm-device-monitor" path="src/platform/cfm-device-monitor" revision="3f42096fc8a1398ecb68703111709fcb0326c944" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
-  <project name="chromiumos/platform/chameleon" path="src/platform/chameleon" revision="ad059ce76d24f4724fa573f2b33e64d67a9e3d1e" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
+  <project name="chromiumos/platform/chameleon" path="src/platform/chameleon" revision="02c39225de4218411f88d86344bde16c7aaae17b" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromiumos/platform/chromiumos-assets" path="src/platform/chromiumos-assets" revision="de6c118f21ef7130feb30d4b7f703cfe2ba2748f" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromiumos/platform/common_bazel" path="src/platform/common_bazel" revision="6a0e4412bbe4c5f15d0c9258e23ead627575b9c7" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromiumos/platform/crdyboot" path="src/platform/crdyboot" revision="e081a6974ed5481ed09c4ca35c704656743abfbd" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromiumos/platform/crospts" path="src/platform/crospts" revision="8d7cb91799179fd85712dfaf7b977327bfc05543" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromiumos/platform/crostestutils" path="src/platform/crostestutils" revision="b0af2792647bbe4e3445ca4b80011a2531399f50" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="buildtools,firmware,minilayout,paygen"/>
-  <project name="chromiumos/platform/crosutils" path="src/scripts" revision="c8dc97e70a6a524fbb7f3b6817fb0434a59312d1" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="buildtools,firmware,labtools,minilayout,paygen,ti50"/>
-  <project name="chromiumos/platform/crosvm" path="src/platform/crosvm" revision="23e53168004b6f7a40ba3b1e3f316fc6d7560052" upstream="refs/heads/chromeos" dest-branch="refs/heads/chromeos" groups="crosvm"/>
+  <project name="chromiumos/platform/crosutils" path="src/scripts" revision="356466d0268600e95eed012a2ff0665d0748ac68" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="buildtools,firmware,labtools,minilayout,paygen,ti50"/>
+  <project name="chromiumos/platform/crosvm" path="src/platform/crosvm" revision="6f74e965cb63c8f0a7ab6f9ab47243a905be7b1f" upstream="refs/heads/chromeos" dest-branch="refs/heads/chromeos" groups="crosvm"/>
   <project name="chromiumos/platform/dagwood" path="src/platform/dagwood" revision="58fb029056d76814b52d193e3ff848236da30622" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="firmware,fwsdk,paygen"/>
-  <project name="chromiumos/platform/depthcharge" path="src/platform/depthcharge" revision="1220620c1508170146c3b5178d2e716cde0ea233" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="firmware,fwsdk"/>
-  <project name="chromiumos/platform/dev-util" path="src/platform/dev" revision="0f941bf379465520bab9ea88d48f45c6e739be69" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="buildtools,devserver,firmware,minilayout,paygen"/>
+  <project name="chromiumos/platform/depthcharge" path="src/platform/depthcharge" revision="81041e7237617f9f79c2db4b3730083f5cd7cde3" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="firmware,fwsdk"/>
+  <project name="chromiumos/platform/dev-util" path="src/platform/dev" revision="e22a6ef94ca8682ee45b0a6dad79a7304bfbd519" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="buildtools,devserver,firmware,minilayout,paygen"/>
   <project name="chromiumos/platform/dolos" path="src/platform/dolos" revision="8f6be8105c29a92b09a2032d4556dcfd23d0e0a9" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromiumos/platform/drm-tests" path="src/platform/drm-tests" revision="6a72340c80ae550b726fc939cb6efbc7a7976eef" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromiumos/platform/ec" path="src/platform/cr50" revision="5b38e0c661f277750d507851eb37a0506e520c99" upstream="refs/heads/cr50_stab" dest-branch="refs/heads/cr50_stab" groups="firmware,paygen"/>
-  <project name="chromiumos/platform/ec" path="src/platform/ec" revision="eb9d3e3775e32a87a9cb747eff72d9e779933881" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="firmware,fwsdk,paygen"/>
-  <project name="chromiumos/platform/ec" path="src/platform/ec-legacy" revision="eb9026e7a216cc5aac4845211bcd7d00cfd4bf99" upstream="refs/heads/ec-legacy" dest-branch="refs/heads/ec-legacy" groups="firmware,fwsdk,paygen"/>
+  <project name="chromiumos/platform/ec" path="src/platform/ec" revision="20ea04ed8bdd740822392648edf58a62d47151db" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="firmware,fwsdk,paygen"/>
+  <project name="chromiumos/platform/ec" path="src/platform/ec-legacy" revision="ee79f81aa09c9974646790d001edb46874f3b231" upstream="refs/heads/ec-legacy" dest-branch="refs/heads/ec-legacy" groups="firmware,fwsdk,paygen"/>
   <project name="chromiumos/platform/ec" path="src/platform/gsc-utils" revision="0e40e71781c0c01e0ac212068e6554bd36126e84" upstream="refs/heads/gsc_utils" dest-branch="refs/heads/gsc_utils" groups="ti50"/>
   <project name="chromiumos/platform/ec" path="src/platform/ish" revision="0349b538289a073973b9c06b1ebb06d8099cb572" upstream="refs/heads/ish" dest-branch="refs/heads/ish" groups="firmware"/>
   <project name="chromiumos/platform/ec" path="src/platform/release-firmware/fpmcu-bloonchipper/ec" revision="7b36ed028c14eb2b75878485d9ccb3d28cc18ec5" upstream="refs/heads/firmware-fpmcu-bloonchipper-release" dest-branch="refs/heads/firmware-fpmcu-bloonchipper-release" groups="firmware">
@@ -121,7 +121,7 @@
   <project name="chromiumos/platform/ec" path="src/platform/release-firmware/fpmcu-helipilot/ec" revision="47ab61906f469a29b214384121498753b8d2a7cc" upstream="refs/heads/firmware-fpmcu-helipilot-release" dest-branch="refs/heads/firmware-fpmcu-helipilot-release" groups="firmware">
     <annotation name="branch-mode" value="pin"/>
   </project>
-  <project name="chromiumos/platform/ec" path="src/platform/release-firmware/fpmcu-helipilot/ec-main" revision="7a6469867a5d0b264b4ac36f093e2c89c01ea42b" upstream="refs/heads/firmware-fpmcu-helipilot-ec-main-release" dest-branch="refs/heads/firmware-fpmcu-helipilot-ec-main-release" groups="firmware">
+  <project name="chromiumos/platform/ec" path="src/platform/release-firmware/fpmcu-helipilot/ec-main" revision="0823ebccd837ae9fd56273e2301b0d1cc4f0002f" upstream="refs/heads/firmware-fpmcu-helipilot-ec-main-release" dest-branch="refs/heads/firmware-fpmcu-helipilot-ec-main-release" groups="firmware">
     <annotation name="branch-mode" value="pin"/>
   </project>
   <project name="chromiumos/platform/ec" path="src/platform/release-firmware/fpmcu-niedzica/ec" revision="b56e9c947257bd435afb416572288cfac4e1d8c5" upstream="refs/heads/firmware-fpmcu-niedzica-release" dest-branch="refs/heads/firmware-fpmcu-niedzica-release" groups="firmware">
@@ -154,8 +154,8 @@
   <project name="chromiumos/platform/hps-firmware" path="src/platform/hps-firmware2" revision="24ba57a774a22bc8ec1fd2e265e4e3c36c89905b" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromiumos/platform/hps-firmware-images" path="src/platform/hps-firmware-images" revision="7da2ddb1a418232fa0711ed09725ffb1bf56953c" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromiumos/platform/human_motion_robot" path="src/platform/human_motion_robot" revision="76e27e9cbd70888fdb048474f0eb3033f6716ab2" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
-  <project name="chromiumos/platform/hwtools/diagnoseme" path="src/platform/hwtools/diagnoseme" revision="2595c0dca7ebed85cabc7fbb19c6a5177bbb047d" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
-  <project name="chromiumos/platform/hwtools/maui" path="src/platform/hwtools/maui" revision="e3c684f0049faeeb0bbe7e8b52590f97e35a7e70" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
+  <project name="chromiumos/platform/hwtools/diagnoseme" path="src/platform/hwtools/diagnoseme" revision="d4b846414d15c33e1b5706504d057eca7caee33a" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
+  <project name="chromiumos/platform/hwtools/maui" path="src/platform/hwtools/maui" revision="c1d1eb4bc31e7c7698556b4fb20a4843e3e99428" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromiumos/platform/initramfs" path="src/platform/initramfs" revision="e47339d4810f5199d21f381fb2de35e3242ee14a" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromiumos/platform/inputcontrol" path="src/platform/inputcontrol" revision="3f476929f23b075d7c7de07fb71e5d77e2ca095c" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromiumos/platform/jabra_vold" path="src/platform/jabra_vold" revision="4d7165970c1dd5422399e3a9fb115d301191f4e2" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
@@ -164,8 +164,8 @@
   <project name="chromiumos/platform/libevdev" path="src/platform/libevdev" revision="272a52c6d286616858fae55e2ec405b323a580d9" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromiumos/platform/libva-fake-driver" path="src/platform/libva-fake-driver" revision="cde6b4b4f3df52bfcaa0e28b1991345e1c506d87" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromiumos/platform/microbenchmarks" path="src/platform/microbenchmarks" revision="217fc2ff67fd8ac85722fdd13c2a4f5420b20805" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
-  <project name="chromiumos/platform/minigbm" path="src/platform/minigbm" revision="cb2b9894fe18a5ba980dd486f9c1bd4ec0a57a54" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="crosvm"/>
-  <project name="chromiumos/platform/minijail" path="src/platform/minijail" revision="934703683e7f9e3ae9473c73088a5c4c048f91ab" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="crosvm"/>
+  <project name="chromiumos/platform/minigbm" path="src/platform/minigbm" revision="142a7b2d8213573204e5ac875d1369b4494781e9" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="crosvm"/>
+  <project name="chromiumos/platform/minijail" path="src/platform/minijail" revision="00b5a97ce446b3aea45426e33024471b8721d02d" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="crosvm"/>
   <project name="chromiumos/platform/mosys" path="src/platform/mosys" revision="b70d8a96252a739408910ce20d25795406390fbe" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromiumos/platform/mttools" path="src/platform/mttools" revision="adf1dbefdb537f53ce02a213f6b3feeee8f7942a" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromiumos/platform/passport" path="src/platform/passport" revision="9a0ad6c11da1ca296da8f173162612717e98244d" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
@@ -173,10 +173,10 @@
   <project name="chromiumos/platform/pinweaver" path="src/platform/pinweaver" revision="c77497fedf74823a17d19caf8a0b886c26cc253c" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="fwsdk,ti50"/>
   <project name="chromiumos/platform/redaction_tool" path="src/platform/redaction_tool" revision="463ac0c505abaf5746599f1b240750e3fdf56ddd" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromiumos/platform/rules_cros" path="src/platform/rules_cros" revision="e7b8e288b01a667dba87d7d2c584b950adb6200c" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
-  <project name="chromiumos/platform/rules_cros_firmware" path="src/platform/rules_cros_firmware" revision="e1d11978de5a77457f70c8bea9ececab25658f93" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="fwsdk,ti50"/>
+  <project name="chromiumos/platform/rules_cros_firmware" path="src/platform/rules_cros_firmware" revision="5a60d25c5be13a458d581fd01b541c68ec821b9a" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="fwsdk,ti50"/>
   <project name="chromiumos/platform/spdm" path="src/platform/spdm" revision="343f1b2865a4ab85386ce1e5f18840389a6a935f" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromiumos/platform/tast" path="src/platform/tast" revision="0df2275384f8614421da689c690347a0d44e4b71" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="minilayout,paygen,ti50"/>
-  <project name="chromiumos/platform/tast-tests" path="src/platform/tast-tests" revision="8f92dde2e3513a8bb3cce445314a69ebb6ddbba4" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="minilayout,paygen,ti50"/>
+  <project name="chromiumos/platform/tast-tests" path="src/platform/tast-tests" revision="2e6dcf204a3b2a840d2d87cb86daf6fbff78f112" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="minilayout,paygen,ti50"/>
   <project name="chromiumos/platform/tflite" path="src/platform/tflite" revision="1dc4c6600b5d097fdff96be83822714717896473" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromiumos/platform/touch_firmware_test" path="src/platform/touch_firmware_test" revision="82215f40ffd2f04f7566e2b5bef3871cbd25cd04" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="firmware"/>
   <project name="chromiumos/platform/touch_updater" path="src/platform/touch_updater" revision="6285e0e1328fdddd2efda13a99f589df3235df82" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
@@ -185,11 +185,11 @@
   <project name="chromiumos/platform/tpm_lite" path="src/platform/tpm_lite" revision="ff8b993e0a65a72c0e3c7b51c02d1048816012a6" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromiumos/platform/tremplin" path="src/platform/tremplin" revision="1c786cd619f1512cf3c97d524a6e3e61ee262fd4" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromiumos/platform/usi-test" path="src/platform/usi-test" revision="724f89c4caa4a07417c2794271c9835568dc9a29" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
-  <project name="chromiumos/platform/vboot_reference" path="src/platform/vboot_reference" revision="933da049849262da23a76c88470e0f88f2e3274b" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="buildtools,firmware,fwsdk,paygen"/>
+  <project name="chromiumos/platform/vboot_reference" path="src/platform/vboot_reference" revision="635688b9cfa8b9a2632400115d709fd2f29c02a4" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="buildtools,firmware,fwsdk,paygen"/>
   <project name="chromiumos/platform/vkbench" path="src/platform/vkbench" revision="8673541bd5c1cd6d1002878bb53d366a9c835ac6" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromiumos/platform/vpd" path="src/platform/vpd" revision="bb6a43ca3e4bd9c024e83b019409eab02ad059d9" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromiumos/platform/xorg-conf" path="src/platform/xorg-conf" revision="25e707c747eb0df75f57d173d3c24f587edae3fa" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
-  <project name="chromiumos/platform2" path="src/platform2" revision="4b562cdf03814e70d8d9a95ef6d2ce3cca050a7a" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="config,crosvm,minilayout,partner-config,paygen"/>
+  <project name="chromiumos/platform2" path="src/platform2" revision="aa0598596af560dfd62a3168d9d575e79ba9ef6a" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="config,crosvm,minilayout,partner-config,paygen"/>
   <project name="chromiumos/project" path="src/project_public" revision="db0f8d67e8bcdb0459d46a28eb6d41888f343dc9" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="partner-config"/>
   <project name="chromiumos/repohooks" path="src/repohooks" revision="77a83e28df9d13f79e66456743292d7681236c62" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="buildtools,crosvm,firmware,fwsdk,labtools,minilayout,paygen,ti50"/>
   <project name="chromiumos/third_party/OP-TEE/optee_os" path="src/third_party/optee_os" revision="01a232ed29d2290d413bddc484ee4e4fe47a8b61" upstream="refs/heads/master" dest-branch="refs/heads/master"/>
@@ -206,7 +206,7 @@
   <project name="chromiumos/third_party/cbootimage" path="src/third_party/cbootimage" revision="b7d5b2d6a6dd05874d86ee900ff441d261f9034c" upstream="refs/heads/master" dest-branch="refs/heads/master" groups="firmware"/>
   <project name="chromiumos/third_party/clspv" path="src/third_party/clspv" revision="da265e1b72742e541c4638952a63dab221a0a266"/>
   <project name="chromiumos/third_party/clvk" path="src/third_party/clvk" revision="b39bd242f86da9374637a1cde040b7cc8847348d"/>
-  <project name="chromiumos/third_party/coreboot" path="src/third_party/coreboot" revision="de8f8aa0987cae97693f832a85490ac03842293d" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="firmware,fwsdk"/>
+  <project name="chromiumos/third_party/coreboot" path="src/third_party/coreboot" revision="b0b8d8e7aeaf86f3eae1808a295e709bec33a67a" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="firmware,fwsdk"/>
   <project name="chromiumos/third_party/cros-adapta" path="src/third_party/cros-adapta" revision="fe8ed49919cd9f6ce0efe86813a388d90e7314b6" upstream="refs/heads/master" dest-branch="refs/heads/master"/>
   <project name="chromiumos/third_party/cryptoc" path="src/third_party/cryptoc" revision="0dd679081b9c8bfa2583d74e3a17a413709ea362" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="firmware,fwsdk"/>
   <project name="chromiumos/third_party/cups" path="src/third_party/cups" revision="59e0d6e367bc339aa5a8584b5e10b1664eed27d3" upstream="refs/heads/chromeos-2.4" dest-branch="refs/heads/chromeos-2.4"/>
@@ -224,24 +224,24 @@
   <project name="chromiumos/third_party/flashrom" path="src/third_party/flashrom-legacy" revision="e1bf80f4c06f7830b236daaf4602227dccce90c2" upstream="refs/heads/crosec-legacy-drv" dest-branch="refs/heads/crosec-legacy-drv" groups="firmware"/>
   <project name="chromiumos/third_party/fwupd" path="src/third_party/fwupd" revision="b233b3348486402f143733a82e009f0668fe1f6e" upstream="refs/heads/fwupd-2.1.2" dest-branch="refs/heads/fwupd-2.1.2"/>
   <project name="chromiumos/third_party/gmmlib" path="src/third_party/gmmlib" revision="86040c51b1452e0686650cf8019536deabccbfa3" upstream="refs/heads/chromeos" dest-branch="refs/heads/chromeos"/>
-  <project name="chromiumos/third_party/hdctools" path="src/third_party/hdctools" revision="84e4cf26722c79153ac747dad88967448e6273c1" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="fwsdk,labtools,paygen"/>
+  <project name="chromiumos/third_party/hdctools" path="src/third_party/hdctools" revision="12cfbdfa3477dcfe1083f0d94354a5548cc65d37" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="fwsdk,labtools,paygen"/>
   <project name="chromiumos/third_party/hostap" path="src/third_party/wpa_supplicant" revision="62b08ec8772dabc6c80300e733866b54f0493f96" upstream="refs/heads/master" dest-branch="refs/heads/master"/>
   <project name="chromiumos/third_party/hostap" path="src/third_party/wpa_supplicant-cros/current" revision="ff5bed5745e3fec927380f0ac24bd9b317e6bb44" upstream="refs/heads/wpa_supplicant-2.10.0" dest-branch="refs/heads/wpa_supplicant-2.10.0"/>
   <project name="chromiumos/third_party/hostap" path="src/third_party/wpa_supplicant-cros/next" revision="ff5bed5745e3fec927380f0ac24bd9b317e6bb44" upstream="refs/heads/wpa_supplicant-2.10.0" dest-branch="refs/heads/wpa_supplicant-2.10.0"/>
   <project name="chromiumos/third_party/huddly-updater" path="src/third_party/huddly-updater" revision="6ef3c43e4e2a856549a67c2f593f3a9158f419b6" upstream="refs/heads/master" dest-branch="refs/heads/master"/>
-  <project name="chromiumos/third_party/igt-gpu-tools" path="src/third_party/igt-gpu-tools" revision="b39c76705c2fe4b225271a398fa98d0322d41794" upstream="refs/heads/upstream/master" dest-branch="refs/heads/upstream/master"/>
+  <project name="chromiumos/third_party/igt-gpu-tools" path="src/third_party/igt-gpu-tools" revision="ad204c198497f3953520b0ccc7672bf2388a7885" upstream="refs/heads/upstream/master" dest-branch="refs/heads/upstream/master"/>
   <project name="chromiumos/third_party/intel-wifi-fw-dump" path="src/third_party/intel-wifi-fw-dump" revision="55982efb2a8fe4e1c11f21e9f7f99a945c9dd617" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromiumos/third_party/kernel" path="src/third_party/kernel/upstream" revision="131eb077c6773c206f2e33856ba704ecba15f8ac" upstream="refs/heads/merge/continuous/chromeos-kernelupstream-6.12" dest-branch="refs/heads/merge/continuous/chromeos-kernelupstream-6.12">
     <annotation name="branch-mode" value="pin"/>
     <annotation name="bisection-branch" value="refs/heads/merge/continuous/kernelupstream-bisect-6.12-rc5_6.12"/>
   </project>
-  <project name="chromiumos/third_party/kernel" path="src/third_party/kernel/v5.4" revision="f153eb0ad2b2d52b911a72f49ca62c56a72dddad" upstream="refs/heads/chromeos-5.4" dest-branch="refs/heads/chromeos-5.4"/>
-  <project name="chromiumos/third_party/kernel" path="src/third_party/kernel/v5.10" revision="8b9b9ffcf17038697e6630e61c4cc405e29307cc" upstream="refs/heads/chromeos-5.10" dest-branch="refs/heads/chromeos-5.10"/>
-  <project name="chromiumos/third_party/kernel" path="src/third_party/kernel/v5.10-arcvm" revision="2e9d469dc807a805526a4b153a9d4a2b7f274eef" upstream="refs/heads/chromeos-5.10-arcvm" dest-branch="refs/heads/chromeos-5.10-arcvm"/>
-  <project name="chromiumos/third_party/kernel" path="src/third_party/kernel/v5.15" revision="14c14d0e1c502105af3792d69cc2f5a3e57c5286" upstream="refs/heads/chromeos-5.15" dest-branch="refs/heads/chromeos-5.15"/>
-  <project name="chromiumos/third_party/kernel" path="src/third_party/kernel/v6.1" revision="7d6b58140e6df35d6cc8a44baecee866076afe53" upstream="refs/heads/chromeos-6.1" dest-branch="refs/heads/chromeos-6.1"/>
-  <project name="chromiumos/third_party/kernel" path="src/third_party/kernel/v6.6" revision="a042ff68c9f47b476700cb9c1124a2baf05b7fd9" upstream="refs/heads/chromeos-6.6" dest-branch="refs/heads/chromeos-6.6"/>
-  <project name="chromiumos/third_party/kernel" path="src/third_party/kernel/v6.12" revision="36437e173158babc812d64bea9221e0092d9e814" upstream="refs/heads/chromeos-6.12" dest-branch="refs/heads/chromeos-6.12"/>
+  <project name="chromiumos/third_party/kernel" path="src/third_party/kernel/v5.4" revision="2bc2b9a9412000fcc2644cd0618b99957626da16" upstream="refs/heads/chromeos-5.4" dest-branch="refs/heads/chromeos-5.4"/>
+  <project name="chromiumos/third_party/kernel" path="src/third_party/kernel/v5.10" revision="a8b09a8486eda1628f752ecb30647c6ba13969b7" upstream="refs/heads/chromeos-5.10" dest-branch="refs/heads/chromeos-5.10"/>
+  <project name="chromiumos/third_party/kernel" path="src/third_party/kernel/v5.10-arcvm" revision="2bfc2ed8c1fcdcd9e9179f5b07f0b1fdcd39f3fb" upstream="refs/heads/chromeos-5.10-arcvm" dest-branch="refs/heads/chromeos-5.10-arcvm"/>
+  <project name="chromiumos/third_party/kernel" path="src/third_party/kernel/v5.15" revision="35322858bb802673b7b36ce18e4da18314748b5b" upstream="refs/heads/chromeos-5.15" dest-branch="refs/heads/chromeos-5.15"/>
+  <project name="chromiumos/third_party/kernel" path="src/third_party/kernel/v6.1" revision="ae9996f35558da1deaa302952b78190d4e86b6b9" upstream="refs/heads/chromeos-6.1" dest-branch="refs/heads/chromeos-6.1"/>
+  <project name="chromiumos/third_party/kernel" path="src/third_party/kernel/v6.6" revision="2c791155e6fa9723c581191a4c309da4b88f8db0" upstream="refs/heads/chromeos-6.6" dest-branch="refs/heads/chromeos-6.6"/>
+  <project name="chromiumos/third_party/kernel" path="src/third_party/kernel/v6.12" revision="69b31838a90fe8d86f4db8c2b6dbcb77bbbb2354" upstream="refs/heads/chromeos-6.12" dest-branch="refs/heads/chromeos-6.12"/>
   <project name="chromiumos/third_party/khronos" path="src/third_party/khronos" revision="87b865f44d94d1ee2d29a68eb26139d304708354" upstream="refs/heads/master" dest-branch="refs/heads/master"/>
   <project name="chromiumos/third_party/lexmark-fax-pnh" path="src/third_party/lexmark-fax-pnh" revision="d80cce020cf6bd6c29c4008beeffd9635a82173d" upstream="refs/heads/master" dest-branch="refs/heads/master"/>
   <project name="chromiumos/third_party/libcamera" path="src/third_party/libcamera/intelipu7" revision="85ba44ffb1115f6e80c87becd46e6410f4c21ab6" upstream="refs/heads/intelipu7" dest-branch="refs/heads/intelipu7"/>
@@ -263,14 +263,14 @@
   <project name="chromiumos/third_party/linux-firmware" path="src/third_party/linux-firmware" revision="3843de179e3acdd72ab097e367c18b3c7d2a77bf" upstream="refs/heads/master" dest-branch="refs/heads/master"/>
   <project name="chromiumos/third_party/logitech-updater" path="src/third_party/logitech-updater" revision="e5e66e52ecf595cc1305f036fff5119889819203" upstream="refs/heads/master" dest-branch="refs/heads/master"/>
   <project name="chromiumos/third_party/marvell" path="src/third_party/marvell" revision="a1da785c038730d7d900415945688f6fb76175f4" upstream="refs/heads/master" dest-branch="refs/heads/master"/>
-  <project name="chromiumos/third_party/mesa" path="src/third_party/mesa" revision="c986c2d8a62ec228775f4c69497bb1a6a1aa4381" upstream="refs/heads/upstream/main" dest-branch="refs/heads/upstream/main"/>
+  <project name="chromiumos/third_party/mesa" path="src/third_party/mesa" revision="d1ceff6dccc9fc39b5e6cba7b7fa00e99de84fca" upstream="refs/heads/upstream/main" dest-branch="refs/heads/upstream/main"/>
   <project name="chromiumos/third_party/mesa" path="src/third_party/mesa-amd" revision="dac04a1d71057d05de249808fec5fdc649ad4ff0" upstream="refs/heads/chromeos-amd" dest-branch="refs/heads/chromeos-amd"/>
   <project name="chromiumos/third_party/mesa" path="src/third_party/mesa-arcvm" revision="fc7931ae88e463c8cd467853c04a22e49a88c796" upstream="refs/heads/chromeos-arcvm" dest-branch="refs/heads/chromeos-arcvm"/>
   <project name="chromiumos/third_party/mesa" path="src/third_party/mesa-freedreno" revision="158b92de3e425da3562e89e31d48cd51d00ec347" upstream="refs/heads/chromeos-freedreno" dest-branch="refs/heads/chromeos-freedreno"/>
   <project name="chromiumos/third_party/mesa" path="src/third_party/mesa-img" revision="2e7833ad916c493969d00871cdf56db4407b80eb" upstream="refs/heads/mesa-19.0" dest-branch="refs/heads/mesa-19.0"/>
   <project name="chromiumos/third_party/mesa" path="src/third_party/mesa-iris" revision="6be1fa53be4ccd0b265a1b6221940f6f98190ac9" upstream="refs/heads/chromeos-iris" dest-branch="refs/heads/chromeos-iris"/>
   <project name="chromiumos/third_party/mesa" path="src/third_party/mesa-radv" revision="4e00f57539aec1d2e2dbe77ad62e22ed3850f472" upstream="refs/heads/chromeos-radv" dest-branch="refs/heads/chromeos-radv"/>
-  <project name="chromiumos/third_party/mesa" path="src/third_party/mesa-reven" revision="bc8501b41626696b521a85bebb5db2f66a51dbc3" upstream="refs/heads/chromeos-reven" dest-branch="refs/heads/chromeos-reven"/>
+  <project name="chromiumos/third_party/mesa" path="src/third_party/mesa-reven" revision="b9405112117bfaa5fc1d81953fe23a04effe2a49" upstream="refs/heads/chromeos-reven" dest-branch="refs/heads/chromeos-reven"/>
   <project name="chromiumos/third_party/mimo-updater" path="src/third_party/mimo-updater" revision="b2167efa4d3d78a965e843560b53c804095d6222" upstream="refs/heads/master" dest-branch="refs/heads/master"/>
   <project name="chromiumos/third_party/mmc-utils" path="src/third_party/mmc-utils" revision="8b550b49a2ad653bac90fce08b92d818e66459b4" upstream="refs/heads/master" dest-branch="refs/heads/master"/>
   <project name="chromiumos/third_party/modemmanager-next" path="src/third_party/modemmanager-next" revision="13ab41e3ac6ac817d2ba0144cc0acc0bcf6458b4" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
@@ -285,13 +285,13 @@
   <project name="chromiumos/third_party/rules_pkg" path="bazel_deps/rules_pkg" revision="a8895dc0fc0a35b2cdad8307e422bf5036e6c15c" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="bazel,firmware,fwsdk,minilayout,ti50"/>
   <project name="chromiumos/third_party/rules_rust" path="bazel_deps/rules_rust" revision="1a1000802717e65aff7146cf3ea07c2e59295b3d" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="bazel,firmware,fwsdk,minilayout,ti50"/>
   <project name="chromiumos/third_party/rust-vmm/vhost" path="src/third_party/rust-vmm/vhost" revision="7c95b4a2c1e378f7328d8bc0510bbb6998f54581" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="crosvm"/>
-  <project name="chromiumos/third_party/rust_crates" path="src/third_party/rust_crates" revision="6f399fb6cccf48cd4505280e59f47c2f78e24acb" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
+  <project name="chromiumos/third_party/rust_crates" path="src/third_party/rust_crates" revision="ac11944ceb8f4b4087e19d98e3c73476cc4b4df5" upstream="refs/heads/main" dest-branch="refs/heads/main"/>
   <project name="chromiumos/third_party/scx" path="src/third_party/scx" revision="59ffe2dba8039845925c96e10ce6c8ac0608063b" upstream="refs/heads/chromeos-1.0.3" dest-branch="refs/heads/chromeos-1.0.3"/>
   <project name="chromiumos/third_party/shellcheck" path="src/third_party/shellcheck" revision="fc5d8cda231bec44becb353c24efd8d5b05ba07d" upstream="refs/heads/chromeos-0.7" dest-branch="refs/heads/chromeos-0.7"/>
   <project name="chromiumos/third_party/sis-updater" path="src/third_party/sis-updater" revision="eaeefa2739d3043eaa0e76d3859caa8244148649" upstream="refs/heads/master" dest-branch="refs/heads/master"/>
   <project name="chromiumos/third_party/svunit" path="src/third_party/svunit" revision="76ffd92958212a8e427a8eb6d24956df6ec19dbe" upstream="refs/heads/chromeos" dest-branch="refs/heads/chromeos"/>
   <project name="chromiumos/third_party/tlsdate" path="src/third_party/tlsdate" revision="1e5bc8c2caaf9d4e39dbaddb3741710e85d2f73e" upstream="refs/heads/master" dest-branch="refs/heads/master"/>
-  <project name="chromiumos/third_party/toolchain-utils" path="src/third_party/toolchain-utils" revision="0a865356a4e9ccd1570462bba4e68caab2269c89" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="firmware,minilayout,paygen"/>
+  <project name="chromiumos/third_party/toolchain-utils" path="src/third_party/toolchain-utils" revision="4603d8c0102ce4a84d078f5e41daf26da2966c38" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="firmware,minilayout,paygen"/>
   <project name="chromiumos/third_party/tpm2" path="src/third_party/tpm2" revision="4356efbfd824e061f4d448386e8abcb7278c2184" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="crosvm,firmware"/>
   <project name="chromiumos/third_party/trousers" path="src/third_party/trousers" revision="e522a7e105df7ed97601a7b2909290eda23aa507" upstream="refs/heads/chromeos-0.3.13" dest-branch="refs/heads/chromeos-0.3.13"/>
   <project name="chromiumos/third_party/u-boot" path="src/third_party/u-boot/files" revision="18a5903fea00411d0f0b89b328b98c93973497ac" upstream="refs/heads/chromeos-v2023.10-next" dest-branch="refs/heads/chromeos-v2023.10-next" groups="fwsdk"/>
@@ -308,7 +308,7 @@
   <project name="chromiumos/third_party/zephyrproject" path="src/platform/release-firmware/fpmcu-chudow/zephyrproject" revision="63aa4549f67f8bc79cc18fafedced91bdda735ac" upstream="refs/heads/firmware-fpmcu-chudow-release" dest-branch="refs/heads/firmware-fpmcu-chudow-release" groups="firmware,zephyr">
     <annotation name="branch-mode" value="pin"/>
   </project>
-  <project name="chromiumos/third_party/zephyrproject" path="src/platform/release-firmware/fpmcu-helipilot/zephyrproject" revision="d6d9bcf9d2d9120765b42bfe2fdadf4a5c6e710d" upstream="refs/heads/firmware-fpmcu-helipilot-release" dest-branch="refs/heads/firmware-fpmcu-helipilot-release" groups="firmware,zephyr">
+  <project name="chromiumos/third_party/zephyrproject" path="src/platform/release-firmware/fpmcu-helipilot/zephyrproject" revision="49312b2a4abb603b90b60f9f2eef33c979416114" upstream="refs/heads/firmware-fpmcu-helipilot-release" dest-branch="refs/heads/firmware-fpmcu-helipilot-release" groups="firmware,zephyr">
     <annotation name="branch-mode" value="pin"/>
   </project>
   <project name="chromiumos/third_party/zephyrproject" path="src/platform/release-firmware/fpmcu-niedzica/zephyrproject" revision="357c1d0225cc053a0a571b8318399cb76b7e754d" upstream="refs/heads/firmware-fpmcu-niedzica-release" dest-branch="refs/heads/firmware-fpmcu-niedzica-release" groups="firmware,zephyr">
@@ -326,11 +326,11 @@
   <project name="chromiumos/third_party/zephyrproject" path="src/platform/release-firmware/fpmcu-stobnica/zephyrproject" revision="81dfa8c383ea426c647a3e21e01ecc5ab657046e" upstream="refs/heads/firmware-fpmcu-stobnica-release" dest-branch="refs/heads/firmware-fpmcu-stobnica-release" groups="firmware,zephyr">
     <annotation name="branch-mode" value="pin"/>
   </project>
-  <project name="chromiumos/third_party/zephyrproject" path="src/third_party/zephyrproject" revision="b94480bf2d549666bb18dbc0626eb4f5c1345812" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="firmware,fwsdk,zephyr"/>
-  <project name="copybot" path="infra/copybot" revision="a2295a8f1ed78f11952d54b6225cd872c9af31ba" upstream="refs/heads/main" dest-branch="refs/heads/main">
+  <project name="chromiumos/third_party/zephyrproject" path="src/third_party/zephyrproject" revision="fd7ad50105b76beadc8a2cd6eadaf170d6b88a14" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="firmware,fwsdk,zephyr"/>
+  <project name="copybot" path="infra/copybot" revision="f1750bdc1cf3c184e9b921dc0d4608c5307a72e3" upstream="refs/heads/main" dest-branch="refs/heads/main">
     <annotation name="branch-mode" value="drop"/>
   </project>
-  <project name="external/github.com/bazelbuild/bazel-central-registry" path="bazel_deps/bazel-central-registry" revision="a2aec3cb25d8ec5d28b75a1fd3d57794125d9755" upstream="refs/heads/upstream/main" dest-branch="refs/heads/upstream/main" groups="bazel,firmware,fwsdk,minilayout,ti50"/>
+  <project name="external/github.com/bazelbuild/bazel-central-registry" path="bazel_deps/bazel-central-registry" revision="0c7e822444ce7eb93d542ead146d55423ba27128" upstream="refs/heads/upstream/main" dest-branch="refs/heads/upstream/main" groups="bazel,firmware,fwsdk,minilayout,ti50"/>
   <project name="external/github.com/google/googletest" path="src/third_party/googletest" revision="6910c9d9165801d8827d628cb72eb7ea9dd538c5" upstream="refs/tags/v1.16.0" dest-branch="refs/tags/v1.16.0" groups="firmware"/>
   <project name="external/github.com/google/gtest-parallel" path="src/third_party/gtest-parallel" revision="cd488bdedc1d2cffb98201a17afc1b298b0b90f1" groups="minilayout"/>
   <project name="external/github.com/google/perfetto" path="src/third_party/perfetto" revision="bd153cb9c843f35cce632e2f21b8cd04b551576e"/>
@@ -341,7 +341,7 @@
   <project name="infra/cop" revision="ec342134d0a5770bf872d96e2809232b424b405d" upstream="refs/heads/main" dest-branch="refs/heads/main">
     <annotation name="branch-mode" value="drop"/>
   </project>
-  <project name="linux-syscall-support" path="src/third_party/lss" revision="29164a80da4d41134950d76d55199ea33fbb9613"/>
+  <project name="linux-syscall-support" path="src/third_party/lss" revision="b4205548fe543c342787e15901f3bc7fad83bbb2"/>
   <project name="platform/build" path="src/aosp/build" remote="aosp" revision="ddfd2f48895512149d43e35b79368c54cef16081" groups="bluetooth"/>
   <project name="platform/external/avb" path="src/aosp/external/avb" remote="aosp" revision="6a02eb836b4945672cdc7507ef7435d3c91e76d5" groups="firmware,fwsdk"/>
   <project name="platform/external/bsdiff" path="src/aosp/external/bsdiff" remote="aosp" revision="22535836b12c5e7430dc9867261c2116d5a4947e" upstream="refs/heads/master" dest-branch="refs/heads/master" groups="paygen"/>
@@ -352,7 +352,7 @@
   <project name="platform/system/keymaster" path="src/aosp/system/keymaster" remote="aosp" revision="49dfc58d6c4c66f5d0b0d06f0161da4e602a1293" upstream="refs/heads/pie-release" dest-branch="refs/heads/pie-release"/>
   <project name="platform/system/libcppbor" path="src/aosp/system/libcppbor" remote="aosp" revision="ef9626806649d45cd1b5dd692695eae82aff5542" upstream="refs/heads/master" dest-branch="refs/heads/master"/>
   <project name="platform/system/tools/sysprop" path="src/aosp/system/tools/sysprop" remote="aosp" revision="aa6e5ff2053d88a326eebc1e1a1bcdc217633c5a" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="bluetooth"/>
-  <project name="website" revision="9881154718b307cee53492b146681bbafecbd6c7" upstream="refs/heads/main" dest-branch="refs/heads/main">
+  <project name="website" revision="383bc1028337e94b62d685c1bbe5672cdad8234f" upstream="refs/heads/main" dest-branch="refs/heads/main">
     <annotation name="branch-mode" value="drop"/>
   </project>
   

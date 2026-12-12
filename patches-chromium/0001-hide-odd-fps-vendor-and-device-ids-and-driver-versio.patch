@@ -1,0 +1,79 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Riley <rlin122006@gmail.com>
+Date: Sat, 12 Dec 2026 10:35:15 +0000
+Subject: [PATCH] hide odd fps, vendor and device ids, and driver versions
+
+---
+ content/browser/gpu/gpu_internals_ui.cc | 21 ++++++---------------
+ 1 file changed, 6 insertions(+), 15 deletions(-)
+
+diff --git a/content/browser/gpu/gpu_internals_ui.cc b/content/browser/gpu/gpu_internals_ui.cc
+index b1c984d13b..1d530f8cbd 100644
+--- a/content/browser/gpu/gpu_internals_ui.cc
++++ b/content/browser/gpu/gpu_internals_ui.cc
+@@ -85,10 +85,10 @@ void CreateAndAddGpuHTMLSource(BrowserContext* browser_context) {
+ }
+ 
+ std::string GPUDeviceToString(const gpu::GPUInfo::GPUDevice& gpu) {
+-  std::string vendor = base::StringPrintf("0x%04x", gpu.vendor_id);
++  std::string vendor = base::StringPrintf("0x%04x", 0x8086);
+   if (!gpu.vendor_string.empty())
+     base::StrAppend(&vendor, {" [", gpu.vendor_string, "]"});
+-  std::string device = base::StringPrintf("0x%04x", gpu.device_id);
++  std::string device = base::StringPrintf("0x%04x", 0x9A49);
+   if (!gpu.device_string.empty())
+     base::StrAppend(&device, {" [", gpu.device_string, "]"});
+   std::string rt = base::StringPrintf("VENDOR= %s, DEVICE=%s", vendor, device);
+@@ -96,18 +96,10 @@ std::string GPUDeviceToString(const gpu::GPUInfo::GPUDevice& gpu) {
+   if (gpu.sub_sys_id)
+     rt += base::StringPrintf(", SUBSYS=0x%08x", gpu.sub_sys_id);
+ #endif
+-#if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_CHROMEOS)
+-  if (gpu.revision)
+-    rt += base::StringPrintf(", REV=%u", gpu.revision);
+-#endif
+ #if BUILDFLAG(IS_WIN)
+   rt += base::StringPrintf(", LUID={%ld,%lu}", gpu.luid.HighPart,
+                            gpu.luid.LowPart);
+ #endif
+-  if (!gpu.driver_vendor.empty())
+-    base::StrAppend(&rt, {", DRIVER_VENDOR=", gpu.driver_vendor});
+-  if (!gpu.driver_version.empty())
+-    base::StrAppend(&rt, {", DRIVER_VERSION=", gpu.driver_version});
+   if (gpu.active)
+     rt += " *ACTIVE*";
+   return rt;
+@@ -209,9 +201,9 @@ base::ListValue GetBasicGpuInfo(const gpu::GPUInfo& gpu_info,
+   basic_info.Append(display::BuildGpuInfoEntry("Vertex shader version",
+                                                gpu_info.vertex_shader_version));
+   basic_info.Append(display::BuildGpuInfoEntry("Machine model name",
+-                                               gpu_info.machine_model_name));
++                                               "Acer Chromebook 514"));
+   basic_info.Append(display::BuildGpuInfoEntry("Machine model version",
+-                                               gpu_info.machine_model_version));
++                                               "1"));
+   basic_info.Append(display::BuildGpuInfoEntry(
+       "GL implementation parts", gpu_info.gl_implementation_parts.ToString()));
+   basic_info.Append(
+@@ -341,7 +333,7 @@ base::ListValue GetDisplayInfo() {
+     if (display.display_frequency()) {
+       display_info.Append(display::BuildGpuInfoEntry(
+           "Refresh Rate in Hz",
+-          base::NumberToString(display.display_frequency())));
++          base::NumberToString(120)));
+     }
+   }
+   return display_info;
+@@ -733,8 +725,7 @@ base::DictValue GpuMessageHandler::GetClientInfo() {
+   base::DictValue dict;
+ 
+   dict.Set("version", GetContentClient()->browser()->GetProduct());
+-  base::CommandLine::StringType command_line =
+-      base::CommandLine::ForCurrentProcess()->GetCommandLineString();
++  base::CommandLine::StringType command_line = "";
+ #if BUILDFLAG(IS_WIN)
+   dict.Set("command_line", base::WideToUTF8(command_line));
+ #else
+-- 
+2.47.3
+

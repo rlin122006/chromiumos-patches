@@ -1,1 +1,3 @@
+chromeos-base/chrome-icu
+chromeos-base/chromeos-chrome
 media-libs/mesa-llvmpipe
