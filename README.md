@@ -6,7 +6,7 @@
 *  ChromiumOS device to flash and test your changes, also known as the DUT. (this project uses qemu-system-x86_64)
 * Multi-core x86-64 CPU
 * 32 GB RAM
-* 200 GB free disk space (NVMe SSD recommended) (this project uses a 300 GB ext4 disk image with podman)
+* 200 GB free disk space (NVMe SSD recommended) (this project uses a 400 GB ext4 disk image with podman)
 
 ## Getting started
 
@@ -77,6 +77,18 @@ xargs -r cros workon --board=amd64-generic start < ../chromiumos-patches/workon.
 ```
 
 ## Patching Chromium
+
+### Get Source
+
+```sh
+mkdir -p ./chromium
+cd ./chromium
+fetch --nohooks --no-history chromium
+cd src
+git fetch --depth=1 origin refs/tags/161.0.8211.0:refs/tags/161.0.8211.0
+git checkout 161.0.8211.0
+gclient sync -D --no-history
+```
 
 ### Get Dependencies
 
