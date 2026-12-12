@@ -26,3 +26,42 @@ git -C "$chromium/src" format-patch \
 cp "$chromium/.gclient" "$here/../gclient.txt"
 cp "$chromium/src/out_amd64-generic/Release/args.gn" \
     "$here/chromium-args.gn" 2>/dev/null || true
+
+# chromium nested dependencies
+scripts_root="$here/.."
+deps_patches="$scripts_root/patches-chromium-deps"
+nested_file="$scripts_root/chromium-nested.txt"
+
+rm -rf "$deps_patches"
+mkdir -p "$deps_patches"
+
+if [ -f "$nested_file" ]; then
+  while IFS= read -r dep || [ -n "$dep" ]; do
+    [ -n "$dep" ] || continue
+
+    sha="$(
+      cd "$chromium" &&
+      gclient revinfo </dev/null |
+        awk -v p="$dep:" '$1 == p { split($2, a, "@"); print a[2] }'
+    )"
+
+    [ -n "$sha" ] || {
+      echo "no pinned revision found for $dep" >&2
+      exit 1
+    }
+
+    dep_repo="$chromium/$dep"
+
+    git -C "$dep_repo" merge-base --is-ancestor "$sha" HEAD || {
+      echo "$dep: $sha is not an ancestor of HEAD" >&2
+      exit 1
+    }
+
+    if [ "$(git -C "$dep_repo" rev-list --count "$sha..HEAD")" -gt 0 ]; then
+      git -C "$dep_repo" format-patch \
+        -q --zero-commit \
+        -o "$deps_patches/$dep" \
+        "$sha..HEAD"
+    fi
+  done < "$nested_file"
+fi

@@ -1,0 +1,67 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Riley <rlin122006@gmail.com>
+Date: Sat, 12 Dec 2026 10:59:46 +0000
+Subject: [PATCH] patched out vendors and certain prefixes
+
+---
+ src/common/angle_version.h | 3 +--
+ src/libANGLE/Caps.cpp      | 2 +-
+ src/libANGLE/Display.cpp   | 6 +++---
+ 3 files changed, 5 insertions(+), 6 deletions(-)
+
+diff --git a/src/common/angle_version.h b/src/common/angle_version.h
+index ca395f8..f84410c 100644
+--- a/src/common/angle_version.h
++++ b/src/common/angle_version.h
+@@ -29,7 +29,6 @@
+ 
+ #define ANGLE_VERSION_STRING                                             \
+     ANGLE_MACRO_STRINGIFY(ANGLE_MAJOR_VERSION)                           \
+-    "." ANGLE_MACRO_STRINGIFY(ANGLE_MINOR_VERSION) ANGLE_REVISION_SUFFIX \
+-        " git hash: " ANGLE_COMMIT_HASH
++    "." ANGLE_MACRO_STRINGIFY(ANGLE_MINOR_VERSION) ANGLE_REVISION_SUFFIX
+ 
+ #endif  // COMMON_ANGLE_VERSION_H_
+diff --git a/src/libANGLE/Caps.cpp b/src/libANGLE/Caps.cpp
+index 5420174..33c3851 100644
+--- a/src/libANGLE/Caps.cpp
++++ b/src/libANGLE/Caps.cpp
+@@ -1244,7 +1244,7 @@ std::vector<std::string> DisplayExtensions::getStrings() const
+     InsertExtensionString("EGL_KHR_mutable_render_buffer",                       mutableRenderBufferKHR,             &extensionStrings);
+     InsertExtensionString("EGL_EXT_protected_content",                           protectedContentEXT,                &extensionStrings);
+     InsertExtensionString("EGL_ANGLE_create_surface_swap_interval",              createSurfaceSwapIntervalANGLE,     &extensionStrings);
+-    InsertExtensionString("EGL_ANGLE_context_virtualization",                    contextVirtualizationANGLE,         &extensionStrings);
++    //InsertExtensionString("EGL_ANGLE_context_virtualization",                    contextVirtualizationANGLE,         &extensionStrings);
+     InsertExtensionString("EGL_KHR_lock_surface3",                               lockSurface3KHR,                    &extensionStrings);
+     InsertExtensionString("EGL_ANGLE_vulkan_image",                              vulkanImageANGLE,                   &extensionStrings);
+     InsertExtensionString("EGL_ANGLE_metal_create_context_ownership_identity",   metalCreateContextOwnershipIdentityANGLE, &extensionStrings);
+diff --git a/src/libANGLE/Display.cpp b/src/libANGLE/Display.cpp
+index 3a7f8c9..2ed8d01 100644
+--- a/src/libANGLE/Display.cpp
++++ b/src/libANGLE/Display.cpp
+@@ -2726,11 +2726,11 @@ bool Display::isValidNativeDisplay(EGLNativeDisplayType display)
+ 
+ std::string Display::generateVendorString() const
+ {
+-    std::string vendorString     = "Google Inc.";
++    std::string vendorString     = "Intel";
+     std::string vendorStringImpl = mImplementation->getVendorString();
+     if (!vendorStringImpl.empty())
+     {
+-        vendorString += " (" + vendorStringImpl + ")";
++        //vendorString += " (" + vendorStringImpl + ")";
+     }
+     return vendorString;
+ }
+@@ -2761,7 +2761,7 @@ std::string Display::generateRendererString(bool includeFullVersion) const
+ 
+     std::ostringstream frontendRendererString;
+     frontendRendererString << "ANGLE (" << vendorString << ", " << rendererString << ", "
+-                           << versionString << ")";
++                           << "OpenGL ES 3.2" << ")";
+     return frontendRendererString.str();
+ }
+ 
+-- 
+2.47.3
+
